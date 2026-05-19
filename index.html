@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rohit Kumar | Full Stack Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">ROHIT<span>.K</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div id="theme-toggle" class="theme-switch">
+                <i class="fa-solid fa-moon"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content fade-in">
+                <h1>Hi, I'm <span class="highlight">Rohit Kumar</span></h1>
+                <h2>Full Stack Developer</h2>
+                <p class="description">
+                    B.Tech CSE student at C.V. Raman Global University[cite: 8, 9]. 
+                    Passionate about building efficient software solutions with Java and Spring Boot[cite: 5, 6].
+                </p>
+                <div class="cta-group">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="assets/Resume.pdf" class="btn btn-outline" target="_blank">View Resume</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://github.com/rohit-kumar1745" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/rohit-kumar1745" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://discordapp.com/users/rohitbhardwaj17" target="_blank"><i class="fa-brands fa-discord"></i></a>
+                    <a href="https://leetcode.com/RohitKumar_17" target="_blank"><i class="fa-solid fa-code"></i></a>
+                </div>
+            </div>
+            <div class="hero-image slide-in">
+                <div class="img-circle-frame">
+                    <img src="assets/profie.jpeg" alt="Rohit Kumar">
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <h2 class="section-title">Technical <span>Skills</span></h2>
+            <div class="skills-grid">
+                <div class="skill-card"><i class="fa-brands fa-java"></i><p>Java (Core & OOP) [cite: 13]</p></div>
+                <div class="skill-card"><i class="fa-solid fa-leaf"></i><p>Spring Boot</p></div>
+                <div class="skill-card"><i class="fa-brands fa-react"></i><p>React</p></div>
+                <div class="skill-card"><i class="fa-solid fa-database"></i><p>MySQL [cite: 15]</p></div>
+                <div class="skill-card"><i class="fa-brands fa-js"></i><p>JavaScript [cite: 14]</p></div>
+                <div class="skill-card"><i class="fa-brands fa-git-alt"></i><p>Git/GitHub [cite: 16]</p></div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <h2 class="section-title">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Library Management System</h3>
+                    <p>Web-based system with book management and issue/return tracking[cite: 22, 23].</p>
+                    <div class="tags"><span>Java</span><span>Web Tech</span><span>MySQL</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/rohit-kumar1745" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <h3>Stock Price Prediction</h3>
+                    <p>Machine Learning system forecasting market prices using Python[cite: 19, 20].</p>
+                    <div class="tags"><span>Python [cite: 21]</span><span>ML</span><span>NumPy [cite: 21]</span></div>
+                    <div class="project-links">
+                        <a href="https://github.com/rohit-kumar1745" target="_blank" class="project-btn"><i class="fa-brands fa-github"></i> Code</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <h2 class="section-title">Get In <span>Touch</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info-card">
+                    <h3>Contact Information</h3>
+                    <p>Feel free to reach out for collaborations or just a friendly hello!</p>
+                    <div class="info-details">
+                        <div class="info-item">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>rohitkumar17jnvl@gmail.com [cite: 3]</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>+91 9508114839 [cite: 3]</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Lakhisarai, Bihar [cite: 3]</span>
+                        </div>
+                        <div class="info-item">
+                            <i class="fa-brands fa-discord"></i>
+                            <span>rohitbhardwaj17</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contact-form">
+                    <div class="form-row">
+                        <input type="text" placeholder="Full Name" required>
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <textarea rows="5" placeholder="Your Message..." required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Rohit Kumar. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
